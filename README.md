@@ -44,6 +44,3 @@ Raw descriptors reproduce most flags, so the anomaly flags largely re-express in
 ## Limitations
 - CNS MPO-lite omits ClogD and pKa. BBBP labels are heterogeneous literature data.
 - Anomaly flags are exploratory; p-values come from a single split and are not corrected for multiple testing.
-
-## Files
-`fig1_descriptor_distributions.png`, `fig2_model_benchmark.png`, `fig3_anomaly_scatter.png`, `fig4_shap_flag_drivers.png`
